@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PascalApp.Tests/PascalApp.Tests.csproj" />
+  <Project Path="PascalTriangle/PascalTriangle.csproj" />
+</Solution>
