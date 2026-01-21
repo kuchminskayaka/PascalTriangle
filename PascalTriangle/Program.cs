@@ -1,25 +1,25 @@
 ﻿using System;
-namespace PascalTriangle
+namespace PascalTriangle;
 class Program
 {
     static void Main(string[] args)
     {
         Console.Write("Введите количество строк треугольника Паскаля n (>0): ");
 
-        // Пытаемся прочитать число (пытаемся преобразовать ввод в число)
+        // Trying to read a number (trying to convert input to a number)
         bool isNumber = int.TryParse(Console.ReadLine(), out int n);
 
-        // Проверяем, что число корректное (Если пользователь ввёл что-то не то (не число или число ≤ 0),то мы сообщаем об ошибке)
-        if (!int.TryParse(Console.ReadLine(), out int n) || n <= 0)
+        // Check that the number is correct (if the user entered something incorrect (not a number or a number ≤ 0), we report an error)
+        if (!int.TryParse(Console.ReadLine(), out int i) || i <= 0)
         {
             Console.WriteLine("Ошибка: нужно ввести целое число больше 0!");
             return;
         }
 
-        // Генерация треугольника
+        // Triangle generation
         int[][] triangle = PascalTriangle.Generate(n);
 
-        // Печать на экран
+        // Print to screen
         PascalTriangle.Print(triangle);
     }
 }

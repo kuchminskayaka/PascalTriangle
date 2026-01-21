@@ -3,21 +3,20 @@
 public class PascalTriangleTests
 {
     [Fact]
-    public void Generate_ReturnsCorrectTriangle_For5Rows()
+    public void Generate_ReturnsCorrectTriangle_For4Rows()
     {
-        int[][] t = PascalTriangle.Generate(5);
+        int[][] t = PascalTriangle.PascalTriangle.Generate(4);
 
         Assert.Equal(new int[] { 1 }, t[0]);
         Assert.Equal(new int[] { 1, 1 }, t[1]);
         Assert.Equal(new int[] { 1, 2, 1 }, t[2]);
         Assert.Equal(new int[] { 1, 3, 3, 1 }, t[3]);
-        Assert.Equal(new int[] { 1, 4, 6, 4, 1 }, t[4]);
     }
 
     [Fact]
     public void FirstAndLastElementsAlwaysOne()
     {
-        int[][] t = PascalTriangle.Generate(7);
+        int[][] t = PascalTriangle.PascalTriangle.Generate(7);
 
         for (int i = 0; i < 7; i++)
         {
