@@ -1,8 +1,9 @@
 ﻿using System;
 
+namespace PascalTriangle;
 public static class PascalTriangle
 {
-    // Генерация
+    // Generation
     public static int[][] Generate(int n)
     {
         int[][] triangle = new int[n][];
@@ -22,7 +23,7 @@ public static class PascalTriangle
         return triangle;
     }
 
-    // Печать равнобедренного треугольника
+    // Printing an isosceles triangle
     public static void Print(int[][] triangle)
     {
         int n = triangle.Length;
